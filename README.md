@@ -1,7 +1,7 @@
 # QA Portfolio – María Tapia 
 This web portfolio showcases my QA projects, including a contact form connected to an API that stores form submissions in a database and displays them on an Admin page.
 
-🔗  [QA Portfolio web](https://mariatapiaqaorganization.github.io/qa-portfolio/)
+🔗  [QA Portfolio web](https://mariatm89.github.io/qa-portfolio/)
 
 
 ## ⚙️ Main Features
@@ -38,7 +38,7 @@ A Supabase database was created to store data submitted through the contact form
 ## 🗄 Form API
 A custom API was built to add, edit, retrieve, and delete data from the Supabase database.
 - API URL (access required): https://ppqsfvypwwvsdpqrbihz.supabase.co/rest/v1/form
-- API Documentation: https://mariatapiaqaorganization.github.io/qa-portfolio/docAPI.html
+- API Documentation: https://mariatm89.github.io/qa-portfolio/docAPI.html
 ---
 
 ## ⚙️ QA Testing
